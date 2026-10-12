@@ -12,6 +12,7 @@
     "validate": "node scripts/validate-content.mjs",
     "build": "node scripts/build.mjs",
     "build:embed": "node scripts/build.mjs --embed",
+    "readme": "node scripts/readme.mjs",
     "preview": "node scripts/dev.mjs --no-watch",
     "test": "node --test tests/*.test.mjs"
   },

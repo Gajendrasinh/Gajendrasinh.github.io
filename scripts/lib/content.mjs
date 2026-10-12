@@ -4,7 +4,7 @@ import { readFile, access } from 'node:fs/promises';
 import path from 'node:path';
 import Ajv from 'ajv';
 
-export const CONTENT_FILES = ['site', 'profile', 'hero', 'about', 'projects', 'results', 'experience', 'skills', 'certifications', 'services', 'contact'];
+export const CONTENT_FILES = ['site', 'profile', 'hero', 'about', 'projects', 'results', 'experience', 'skills', 'certifications', 'services', 'contact', 'readme'];
 
 const readJson = async (file) => {
   const text = await readFile(file, 'utf8');

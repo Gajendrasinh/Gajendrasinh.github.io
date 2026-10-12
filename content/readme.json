@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/readme.schema.json",
+  "bannerAlt": "{name}, {title} Open the live site.",
+  "liveSite": "Visit the live site",
+  "skillsAlt": "Periodic table of {count} technologies in {families} families: {list}.",
+  "resultsAlt": "Measured results: {list}.",
+  "repository": {
+    "eyebrow": "This repository",
+    "heading": "How the site is built",
+    "text": "This is the source of [{host}]({site}). Every word on the site, and in this README, comes from the JSON files in `content/`. A small Node build renders them to static HTML, and GitHub Actions publishes the result to GitHub Pages.",
+    "points": [
+      "No framework: plain HTML, CSS and JavaScript modules",
+      "Content checked against JSON Schema before every build",
+      "Day and night mode that follows the device or the visitor's choice",
+      "Search-friendly: static content, structured data, sitemap and link preview"
+    ],
+    "commandsLabel": "Run it locally",
+    "commands": [
+      { "run": "npm install", "note": "once" },
+      { "run": "npm run dev", "note": "preview at http://localhost:5173" },
+      { "run": "npm test", "note": "content, templates and the built page" },
+      { "run": "npm run readme", "note": "rewrite this README after editing content" }
+    ],
+    "guide": {
+      "text": "Full guide to the structure, the content files and going live:",
+      "label": "Developer guide",
+      "file": "docs/DEVELOPMENT.md"
+    }
+  }
+}
