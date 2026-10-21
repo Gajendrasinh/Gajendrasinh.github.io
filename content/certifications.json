@@ -2,12 +2,66 @@
   "$schema": "../schema/certifications.schema.json",
   "eyebrow": "Courses and certifications",
   "heading": "Always *learning.*",
-  "intro": "Seven Anthropic courses on Claude, MCP and agent skills completed in 2026, Google's generative AI course, and two Red Hat certifications in Java EE and CI/CD.",
+  "intro": "The Google AI Professional Certificate and its eight courses, seven Anthropic courses on Claude, MCP and agent skills, all completed in 2026, plus Google's generative AI course and two Red Hat certifications in Java EE and CI/CD.",
   "verify": {
     "label": "Verify",
     "description": "Verify the {title} certificate"
   },
   "items": [
+    {
+      "issuer": "Google",
+      "title": "Google AI Professional Certificate",
+      "meta": "Issued Oct 2026 · ID 60MO3SLMX3IA",
+      "url": "https://www.coursera.org/account/accomplishments/specialization/60MO3SLMX3IA"
+    },
+    {
+      "issuer": "Google",
+      "title": "AI Fundamentals",
+      "meta": "Issued Oct 2026 · ID OFC0A295APE2",
+      "url": "https://www.coursera.org/account/accomplishments/records/OFC0A295APE2"
+    },
+    {
+      "issuer": "Google",
+      "title": "AI for Brainstorming and Planning",
+      "meta": "Issued Oct 2026 · ID E1RESOEE1PI3",
+      "url": "https://www.coursera.org/account/accomplishments/records/E1RESOEE1PI3"
+    },
+    {
+      "issuer": "Google",
+      "title": "AI for Research and Insights",
+      "meta": "Issued Oct 2026 · ID 7FUS16VNX172",
+      "url": "https://www.coursera.org/account/accomplishments/records/7FUS16VNX172"
+    },
+    {
+      "issuer": "Google",
+      "title": "AI for Writing and Communicating",
+      "meta": "Issued Oct 2026 · ID UZEGB6IJ5ISZ",
+      "url": "https://www.coursera.org/account/accomplishments/records/UZEGB6IJ5ISZ"
+    },
+    {
+      "issuer": "Google",
+      "title": "AI for Content Creation",
+      "meta": "Issued Oct 2026 · ID ROI0XH5WLC1Z",
+      "url": "https://www.coursera.org/account/accomplishments/records/ROI0XH5WLC1Z"
+    },
+    {
+      "issuer": "Google",
+      "title": "AI for Data Analysis",
+      "meta": "Issued Oct 2026 · ID G0NAA1JWDJWS",
+      "url": "https://www.coursera.org/account/accomplishments/records/G0NAA1JWDJWS"
+    },
+    {
+      "issuer": "Google",
+      "title": "AI for App Building",
+      "meta": "Issued Oct 2026 · ID 5LSJFTANO8TB",
+      "url": "https://www.coursera.org/account/accomplishments/records/5LSJFTANO8TB"
+    },
+    {
+      "issuer": "Google",
+      "title": "AI for App Deployment",
+      "meta": "Issued Oct 2026 · ID WVX0FFDF3E8P",
+      "url": "https://www.coursera.org/account/accomplishments/records/WVX0FFDF3E8P"
+    },
     {
       "issuer": "Anthropic",
       "title": "Model Context Protocol: Advanced Topics",

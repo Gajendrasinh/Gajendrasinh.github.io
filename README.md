@@ -327,9 +327,18 @@ Plumslice Lab &amp; Lumium Innovation · India<br>
 
 ## Always learning.
 
-<p>Seven Anthropic courses on Claude, MCP and agent skills completed in 2026, Google&#39;s generative AI course, and two Red Hat certifications in Java EE and CI/CD.</p>
+<p>The Google AI Professional Certificate and its eight courses, seven Anthropic courses on Claude, MCP and agent skills, all completed in 2026, plus Google&#39;s generative AI course and two Red Hat certifications in Java EE and CI/CD.</p>
 
 <table>
+<tr><td><sub>Google</sub></td><td><b>Google AI Professional Certificate</b><br><sub>Issued Oct 2026 · ID 60MO3SLMX3IA</sub></td><td><a href="https://www.coursera.org/account/accomplishments/specialization/60MO3SLMX3IA" title="Verify the Google AI Professional Certificate certificate">Verify ›</a></td></tr>
+<tr><td><sub>Google</sub></td><td><b>AI Fundamentals</b><br><sub>Issued Oct 2026 · ID OFC0A295APE2</sub></td><td><a href="https://www.coursera.org/account/accomplishments/records/OFC0A295APE2" title="Verify the AI Fundamentals certificate">Verify ›</a></td></tr>
+<tr><td><sub>Google</sub></td><td><b>AI for Brainstorming and Planning</b><br><sub>Issued Oct 2026 · ID E1RESOEE1PI3</sub></td><td><a href="https://www.coursera.org/account/accomplishments/records/E1RESOEE1PI3" title="Verify the AI for Brainstorming and Planning certificate">Verify ›</a></td></tr>
+<tr><td><sub>Google</sub></td><td><b>AI for Research and Insights</b><br><sub>Issued Oct 2026 · ID 7FUS16VNX172</sub></td><td><a href="https://www.coursera.org/account/accomplishments/records/7FUS16VNX172" title="Verify the AI for Research and Insights certificate">Verify ›</a></td></tr>
+<tr><td><sub>Google</sub></td><td><b>AI for Writing and Communicating</b><br><sub>Issued Oct 2026 · ID UZEGB6IJ5ISZ</sub></td><td><a href="https://www.coursera.org/account/accomplishments/records/UZEGB6IJ5ISZ" title="Verify the AI for Writing and Communicating certificate">Verify ›</a></td></tr>
+<tr><td><sub>Google</sub></td><td><b>AI for Content Creation</b><br><sub>Issued Oct 2026 · ID ROI0XH5WLC1Z</sub></td><td><a href="https://www.coursera.org/account/accomplishments/records/ROI0XH5WLC1Z" title="Verify the AI for Content Creation certificate">Verify ›</a></td></tr>
+<tr><td><sub>Google</sub></td><td><b>AI for Data Analysis</b><br><sub>Issued Oct 2026 · ID G0NAA1JWDJWS</sub></td><td><a href="https://www.coursera.org/account/accomplishments/records/G0NAA1JWDJWS" title="Verify the AI for Data Analysis certificate">Verify ›</a></td></tr>
+<tr><td><sub>Google</sub></td><td><b>AI for App Building</b><br><sub>Issued Oct 2026 · ID 5LSJFTANO8TB</sub></td><td><a href="https://www.coursera.org/account/accomplishments/records/5LSJFTANO8TB" title="Verify the AI for App Building certificate">Verify ›</a></td></tr>
+<tr><td><sub>Google</sub></td><td><b>AI for App Deployment</b><br><sub>Issued Oct 2026 · ID WVX0FFDF3E8P</sub></td><td><a href="https://www.coursera.org/account/accomplishments/records/WVX0FFDF3E8P" title="Verify the AI for App Deployment certificate">Verify ›</a></td></tr>
 <tr><td><sub>Anthropic</sub></td><td><b>Model Context Protocol: Advanced Topics</b><br><sub>Issued Sep 2026 · ID m3go3ku6b7vt</sub></td><td><a href="https://verify.skilljar.com/c/m3go3ku6b7vt" title="Verify the Model Context Protocol: Advanced Topics certificate">Verify ›</a></td></tr>
 <tr><td><sub>Anthropic</sub></td><td><b>Model Context Protocol (MCP)</b><br><sub>Issued Sep 2026 · ID hrtfxcp6z7e2</sub></td><td><a href="https://verify.skilljar.com/c/hrtfxcp6z7e2" title="Verify the Model Context Protocol (MCP) certificate">Verify ›</a></td></tr>
 <tr><td><sub>Anthropic</sub></td><td><b>AI Fluency: Framework &amp; Foundations</b><br><sub>Issued Sep 2026 · ID va29dpe3nrs2</sub></td><td><a href="https://verify.skilljar.com/c/va29dpe3nrs2" title="Verify the AI Fluency: Framework &amp; Foundations certificate">Verify ›</a></td></tr>
