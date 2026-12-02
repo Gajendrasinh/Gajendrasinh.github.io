@@ -66,6 +66,7 @@ export function action(item, ctx, extraClass = '') {
 
 /** Resume download link. Inside the Claude viewer a plain download is blocked, so the embed build opens it in a tab. */
 export function resumeLink(label, ctx, cls) {
-  const how = ctx.embed ? EXTERNAL : 'download';
-  return `<a class="${cls} js-resume" href="${esc(ctx.profile.resume.file)}" ${how}>${esc(label)}</a>`;
+  const { file, downloadName } = ctx.profile.resume;
+  const how = ctx.embed ? EXTERNAL : `download="${esc(downloadName || file)}"`;
+  return `<a class="${cls} js-resume" href="${esc(file)}" ${how}>${esc(label)}</a>`;
 }

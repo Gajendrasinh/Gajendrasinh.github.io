@@ -429,7 +429,7 @@ Plumslice Lab &amp; Lumium Innovation · India<br>
 <tr><td><sub>WhatsApp</sub></td><td>+65 8312 9493</td><td align="right"><a href="https://wa.me/6583129493"><img src="docs/readme/btn-whatsapp.svg" alt="WhatsApp" height="40"></a></td></tr>
 <tr><td><sub>LinkedIn</sub></td><td><a href="https://www.linkedin.com/in/gzala">linkedin.com/in/gzala</a></td><td align="right"><a href="https://www.linkedin.com/in/gzala"><img src="docs/readme/btn-linkedin.svg" alt="LinkedIn" height="40"></a></td></tr>
 <tr><td><sub>GitHub</sub></td><td><a href="https://github.com/Gajendrasinh">github.com/Gajendrasinh</a></td><td align="right"><a href="https://github.com/Gajendrasinh"><img src="docs/readme/btn-github.svg" alt="GitHub" height="40"></a></td></tr>
-<tr><td><sub>Resume</sub></td><td>Gajendrasinh_Zala_Resume.pdf</td><td align="right"><a href="https://gajendrasinh.github.io/Gajendrasinh_Zala_Resume.pdf"><img src="docs/readme/btn-download-resume.svg" alt="Download resume" height="40"></a></td></tr>
+<tr><td><sub>Resume</sub></td><td>Gajendrasinh_Zala_Senior_AI_Application_Engineer.pdf</td><td align="right"><a href="https://gajendrasinh.github.io/Gajendrasinh_Zala_Resume.pdf"><img src="docs/readme/btn-download-resume.svg" alt="Download resume" height="40"></a></td></tr>
 </table>
 
 ---
