@@ -20,7 +20,7 @@
 
 <p align="center">
   <sub>Platforms delivered for</sub><br>
-  <b>Rhino Partners (Client: JTC Corporation) &nbsp;·&nbsp; Avanade (Client: MAS) &nbsp;·&nbsp; OCBC Bank &nbsp;·&nbsp; Visa &nbsp;·&nbsp; Toshiba Global Commerce &nbsp;·&nbsp; DHL</b>
+  <b>Rhino Partners (Client: JTC Corporation) &nbsp;·&nbsp; Avanade (Client: Monetary Authority of Singapore) &nbsp;·&nbsp; OCBC Bank &nbsp;·&nbsp; Visa &nbsp;·&nbsp; Toshiba Global Commerce &nbsp;·&nbsp; DHL</b>
 </p>
 
 ---
@@ -32,8 +32,8 @@
 
 <img src="public/badge-photo.jpg" alt="3D character portrait of Gajendrasinh Zala" width="150" align="right">
 
-<p>I build the systems regulated businesses run on: Java and Spring Boot microservices, event-driven with Kafka, with React.js and Angular front ends. In 12+ years I&#39;ve shipped them for Rhino Partners (Client: JTC Corporation), Avanade (Client: MAS), OCBC, Visa, Toshiba and DHL.</p>
-<p>In my current role at Rhino Partners (Client: JTC Corporation) I design and deliver production AI applications: chatbots, knowledge assistants, RAG and agentic workflows on Azure OpenAI, Azure AI Foundry and Azure AI Search. Before that, at Avanade (Client: MAS), I put a RAG chatbot into production on OpenAI embeddings and pgvector. I work with Claude Code, GitHub Copilot and Cline every day, and I mentor engineers on AI-assisted delivery.</p>
+<p>I build the systems regulated businesses run on: Java and Spring Boot microservices, event-driven with Kafka, with React.js and Angular front ends. In 12+ years I&#39;ve shipped them for Rhino Partners (Client: JTC Corporation), Avanade (Client: Monetary Authority of Singapore), OCBC, Visa, Toshiba and DHL.</p>
+<p>In my current role at Rhino Partners (Client: JTC Corporation) I design and deliver production AI applications: chatbots, knowledge assistants, RAG and agentic workflows on Azure OpenAI, Azure AI Foundry and Azure AI Search. Before that, at Avanade (Client: Monetary Authority of Singapore), I put a RAG chatbot into production on OpenAI embeddings and pgvector. I work with Claude Code, GitHub Copilot and Cline every day, and I mentor engineers on AI-assisted delivery.</p>
 
 <table>
 <tr><th align="left">What you can hire me for</th><th align="left">Quick facts</th></tr>
@@ -69,7 +69,7 @@
 <p>Five production platforms for a regulator, a bank, retail and payments, and one open-source MCP server. Each shows the need, what I built and the result.</p>
 
 <details open>
-<summary><b>PathFin.ai</b>&nbsp; <sub>Avanade Asia (Client: MAS) · Generative AI</sub></summary>
+<summary><b>PathFin.ai</b>&nbsp; <sub>Avanade Asia (Client: Monetary Authority of Singapore) · Generative AI</sub></summary>
 <br>
 <table>
 <tr><td valign="top" width="64%">
@@ -93,7 +93,7 @@
 </details>
 
 <details>
-<summary><b>CBDC Platform</b>&nbsp; <sub>Avanade Asia (Client: MAS) · Digital currency</sub></summary>
+<summary><b>CBDC Platform</b>&nbsp; <sub>Avanade Asia (Client: Monetary Authority of Singapore) · Digital currency</sub></summary>
 <br>
 <table>
 <tr><td valign="top" width="64%">
@@ -220,7 +220,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/readme/results-dark.svg">
-  <img src="docs/readme/results-light.svg" alt="Measured results: ~99% security audit compliance (Avanade (Client: MAS) · CBDC); ~60% faster deployments (Avanade (Client: MAS) · PathFin.ai); ~40% lower infrastructure cost (Avanade (Client: MAS) · PathFin.ai); ~70% less debugging time (Avanade (Client: MAS) · CBDC); ~1M records processed (Toshiba · SAP); 20% higher api throughput (Visa · Payments)." width="100%">
+  <img src="docs/readme/results-light.svg" alt="Measured results: ~99% security audit compliance (Avanade (Client: Monetary Authority of Singapore) · CBDC); ~60% faster deployments (Avanade (Client: Monetary Authority of Singapore) · PathFin.ai); ~40% lower infrastructure cost (Avanade (Client: Monetary Authority of Singapore) · PathFin.ai); ~70% less debugging time (Avanade (Client: Monetary Authority of Singapore) · CBDC); ~1M records processed (Toshiba · SAP); 20% higher api throughput (Visa · Payments)." width="100%">
 </picture>
 
 ---
@@ -248,7 +248,7 @@ Rhino Partners Pte Ltd (Client: JTC Corporation) · Singapore<br>
 <sub>Regulator</sub>
 </td><td valign="top">
 <b>Senior Full Stack Developer &amp; AI Engineer</b><br>
-Avanade Asia Pte Ltd (Client: MAS) · deployed at Monetary Authority of Singapore<br>
+Avanade Asia Pte Ltd (Client: Monetary Authority of Singapore) · Singapore<br>
 <sub>Nov 2025 – Nov 2026</sub>
 <p>Architected <a href="https://pathfin.ai/">PathFin.ai</a>, a financial AI platform with a RAG chatbot in production, and a two-portal CBDC issuance platform on Hyperledger Besu that passed the client&#39;s security audits.</p>
 <p><code><b>~99% audit compliance</b></code> <code>RAG in production</code> <code>Serverless AWS</code></p>

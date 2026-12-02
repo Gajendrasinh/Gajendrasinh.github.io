@@ -5,7 +5,7 @@
   "intro": "Six outcomes from production work, each measured against the baseline before I started.",
   "items": [
     {
-      "context": "Avanade (Client: MAS) · CBDC",
+      "context": "Avanade (Client: Monetary Authority of Singapore) · CBDC",
       "prefix": "~",
       "value": 99,
       "suffix": "%",
@@ -13,7 +13,7 @@
       "text": "Security audits passed, with OpenID SSO and Active Directory authorisation."
     },
     {
-      "context": "Avanade (Client: MAS) · PathFin.ai",
+      "context": "Avanade (Client: Monetary Authority of Singapore) · PathFin.ai",
       "prefix": "~",
       "value": 60,
       "suffix": "%",
@@ -21,7 +21,7 @@
       "text": "After I rebuilt the backend as serverless AWS."
     },
     {
-      "context": "Avanade (Client: MAS) · PathFin.ai",
+      "context": "Avanade (Client: Monetary Authority of Singapore) · PathFin.ai",
       "prefix": "~",
       "value": 40,
       "suffix": "%",
@@ -29,7 +29,7 @@
       "text": "From the same move to auto-scaling serverless."
     },
     {
-      "context": "Avanade (Client: MAS) · CBDC",
+      "context": "Avanade (Client: Monetary Authority of Singapore) · CBDC",
       "prefix": "~",
       "value": 70,
       "suffix": "%",

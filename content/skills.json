@@ -138,7 +138,7 @@
       "symbol": "Re",
       "name": "React",
       "family": "frontend",
-      "text": "AI application front ends at Rhino Partners (Client: JTC Corporation), plus portals and micro-frontends at Avanade (Client: MAS), Toshiba, OCBC and Visa.",
+      "text": "AI application front ends at Rhino Partners (Client: JTC Corporation), plus portals and micro-frontends at Avanade (Client: Monetary Authority of Singapore), Toshiba, OCBC and Visa.",
       "logo": "react"
     },
     {
@@ -263,21 +263,21 @@
       "symbol": "Dk",
       "name": "Docker",
       "family": "cloud",
-      "text": "Containerised AI applications at Rhino Partners (Client: JTC Corporation), and services at Avanade (Client: MAS), Toshiba and OCBC.",
+      "text": "Containerised AI applications at Rhino Partners (Client: JTC Corporation), and services at Avanade (Client: Monetary Authority of Singapore), Toshiba and OCBC.",
       "logo": "docker"
     },
     {
       "symbol": "Os",
       "name": "OpenShift",
       "family": "cloud",
-      "text": "CI/CD pipelines at Toshiba and CBDC services at Avanade (Client: MAS).",
+      "text": "CI/CD pipelines at Toshiba and CBDC services at Avanade (Client: Monetary Authority of Singapore).",
       "logo": "openshift"
     },
     {
       "symbol": "Jk",
       "name": "Jenkins",
       "family": "cloud",
-      "text": "CI/CD at Avanade (Client: MAS), Toshiba and Visa. Red Hat certified.",
+      "text": "CI/CD at Avanade (Client: Monetary Authority of Singapore), Toshiba and Visa. Red Hat certified.",
       "logo": "jenkins"
     },
     {
