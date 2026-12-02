@@ -9,6 +9,8 @@
 /* the roles are typed out one at a time. The letters still to come keep their space, unseen,
    so the word stays centred while it is typed */
 .ghost b{font-weight:inherit}
+/* The role text is sized by measuring it, so size changes must apply at once, even with reduced motion. */
+.ghost span,.ghost span *{transition:none!important}
 .ghost .rest{visibility:hidden}
 .ghost .caret{display:inline-block;position:relative;width:0;height:.76em;vertical-align:-.06em}
 .ghost .caret::after{content:"";position:absolute;left:.035em;top:0;width:.045em;height:100%;border-radius:.03em;background:var(--ink);animation:blink 1s steps(1) infinite}

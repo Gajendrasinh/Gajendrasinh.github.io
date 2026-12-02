@@ -2,12 +2,33 @@
   "$schema": "../schema/experience.schema.json",
   "eyebrow": "Experience",
   "heading": "Twelve years *in production.*",
-  "intro": "Six roles, newest first. Each year marks when the role began.",
+  "intro": "Seven roles, newest first. Each year marks when the role began.",
   "items": [
+    {
+      "year": "2026",
+      "sector": "Government",
+      "period": "Dec 2026 – present",
+      "title": "Senior AI Application Engineer",
+      "organisation": "Rhino Partners Pte Ltd (Client: JTC Corporation)",
+      "detail": "Singapore",
+      "text": "Turning AI prototypes into secure, enterprise-ready applications: chatbots, knowledge assistants, RAG and agentic workflows on Azure OpenAI, Azure AI Foundry and Azure AI Search, with React, TypeScript, Python and Java around them.",
+      "tags": [
+        {
+          "label": "Production AI apps",
+          "highlight": true
+        },
+        {
+          "label": "Azure OpenAI · AI Search"
+        },
+        {
+          "label": "RAG & agents"
+        }
+      ]
+    },
     {
       "year": "2025",
       "sector": "Regulator",
-      "period": "Nov 2025 – present",
+      "period": "Nov 2025 – Nov 2026",
       "title": "Senior Full Stack Developer & AI Engineer",
       "organisation": "Avanade Asia Pte Ltd (Client: MAS)",
       "detail": "deployed at Monetary Authority of Singapore",

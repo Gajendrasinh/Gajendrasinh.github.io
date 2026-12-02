@@ -2,8 +2,8 @@
   "$schema": "../schema/about.schema.json",
   "eyebrow": "About",
   "heading": "Hi, I'm __{name}.__",
-  "lead": "I build the systems regulated businesses run on: Java and Spring Boot microservices, event-driven with Kafka, with React.js and Angular front ends. In 12+ years I've shipped them for Avanade (Client: MAS), OCBC, Visa, Toshiba and DHL.",
-  "body": "In my current role at Avanade (Client: MAS) I put generative AI into production: a RAG chatbot on OpenAI embeddings and pgvector for a financial platform. I work with Claude Code, GitHub Copilot and Cline every day, and I mentor engineers on AI-assisted delivery.",
+  "lead": "I build the systems regulated businesses run on: Java and Spring Boot microservices, event-driven with Kafka, with React.js and Angular front ends. In 12+ years I've shipped them for Rhino Partners (Client: JTC Corporation), Avanade (Client: MAS), OCBC, Visa, Toshiba and DHL.",
+  "body": "In my current role at Rhino Partners (Client: JTC Corporation) I design and deliver production AI applications: chatbots, knowledge assistants, RAG and agentic workflows on Azure OpenAI, Azure AI Foundry and Azure AI Search. Before that, at Avanade (Client: MAS), I put a RAG chatbot into production on OpenAI embeddings and pgvector. I work with Claude Code, GitHub Copilot and Cline every day, and I mentor engineers on AI-assisted delivery.",
   "roles": {
     "label": "What you can hire me for",
     "items": [
@@ -13,7 +13,7 @@
       },
       {
         "title": "AI engineer",
-        "text": "RAG, embeddings, vector search and LLM APIs in production, plus MCP servers for AI agents."
+        "text": "Production AI applications: RAG, embeddings, vector search, agents and LLM APIs on Azure OpenAI and OpenAI, plus MCP servers for AI agents."
       },
       {
         "title": "Technical lead",
@@ -68,7 +68,7 @@
       },
       {
         "label": "Currently",
-        "value": "Avanade Asia Pte Ltd (Client: MAS)"
+        "value": "Rhino Partners Pte Ltd (Client: JTC Corporation)"
       },
       {
         "label": "Experience",
@@ -81,7 +81,7 @@
     "title": "Developer ID",
     "subtitle": "Portfolio · 2026",
     "strap": "{name}",
-    "role": "Senior Full Stack Developer & AI Engineer",
+    "role": "Senior AI Application Engineer",
     "fields": [
       {
         "label": "Base",

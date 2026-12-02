@@ -20,7 +20,7 @@
 
 <p align="center">
   <sub>Platforms delivered for</sub><br>
-  <b>Avanade (Client: MAS) &nbsp;·&nbsp; OCBC Bank &nbsp;·&nbsp; Visa &nbsp;·&nbsp; Toshiba Global Commerce &nbsp;·&nbsp; DHL</b>
+  <b>Rhino Partners (Client: JTC Corporation) &nbsp;·&nbsp; Avanade (Client: MAS) &nbsp;·&nbsp; OCBC Bank &nbsp;·&nbsp; Visa &nbsp;·&nbsp; Toshiba Global Commerce &nbsp;·&nbsp; DHL</b>
 </p>
 
 ---
@@ -32,14 +32,14 @@
 
 <img src="public/badge-photo.jpg" alt="3D character portrait of Gajendrasinh Zala" width="150" align="right">
 
-<p>I build the systems regulated businesses run on: Java and Spring Boot microservices, event-driven with Kafka, with React.js and Angular front ends. In 12+ years I&#39;ve shipped them for Avanade (Client: MAS), OCBC, Visa, Toshiba and DHL.</p>
-<p>In my current role at Avanade (Client: MAS) I put generative AI into production: a RAG chatbot on OpenAI embeddings and pgvector for a financial platform. I work with Claude Code, GitHub Copilot and Cline every day, and I mentor engineers on AI-assisted delivery.</p>
+<p>I build the systems regulated businesses run on: Java and Spring Boot microservices, event-driven with Kafka, with React.js and Angular front ends. In 12+ years I&#39;ve shipped them for Rhino Partners (Client: JTC Corporation), Avanade (Client: MAS), OCBC, Visa, Toshiba and DHL.</p>
+<p>In my current role at Rhino Partners (Client: JTC Corporation) I design and deliver production AI applications: chatbots, knowledge assistants, RAG and agentic workflows on Azure OpenAI, Azure AI Foundry and Azure AI Search. Before that, at Avanade (Client: MAS), I put a RAG chatbot into production on OpenAI embeddings and pgvector. I work with Claude Code, GitHub Copilot and Cline every day, and I mentor engineers on AI-assisted delivery.</p>
 
 <table>
 <tr><th align="left">What you can hire me for</th><th align="left">Quick facts</th></tr>
 <tr><td valign="top" width="55%">
 <p><b>Full stack engineer</b><br>Java, Spring Boot, microservices and Kafka on the back end, React.js and Angular on the front end, running on AWS.</p>
-<p><b>AI engineer</b><br>RAG, embeddings, vector search and LLM APIs in production, plus MCP servers for AI agents.</p>
+<p><b>AI engineer</b><br>Production AI applications: RAG, embeddings, vector search, agents and LLM APIs on Azure OpenAI and OpenAI, plus MCP servers for AI agents.</p>
 <p><b>Technical lead</b><br>I led a six-service SAP integration from proof of concept to production.</p>
 </td><td valign="top">
 <table>
@@ -49,7 +49,7 @@
 <tr><td>Part-time</td><td><b>Mentoring, training, freelance</b></td></tr>
 <tr><td>Based in</td><td><b>Singapore</b></td></tr>
 <tr><td>Work pass</td><td><b>Employment Pass</b></td></tr>
-<tr><td>Currently</td><td><b>Avanade Asia Pte Ltd (Client: MAS)</b></td></tr>
+<tr><td>Currently</td><td><b>Rhino Partners Pte Ltd (Client: JTC Corporation)</b></td></tr>
 <tr><td>Experience</td><td><b>12+ years, since 2014</b></td></tr>
 </table>
 </td></tr>
@@ -230,16 +230,26 @@
 
 ## Twelve years in production.
 
-<p>Six roles, newest first. Each year marks when the role began.</p>
+<p>Seven roles, newest first. Each year marks when the role began.</p>
 
 <table>
+<tr><td valign="top" align="center" width="130">
+<h3>2026</h3>
+<sub>Government</sub>
+</td><td valign="top">
+<b>Senior AI Application Engineer</b><br>
+Rhino Partners Pte Ltd (Client: JTC Corporation) · Singapore<br>
+<sub>Dec 2026 – present</sub>
+<p>Turning AI prototypes into secure, enterprise-ready applications: chatbots, knowledge assistants, RAG and agentic workflows on Azure OpenAI, Azure AI Foundry and Azure AI Search, with React, TypeScript, Python and Java around them.</p>
+<p><code><b>Production AI apps</b></code> <code>Azure OpenAI · AI Search</code> <code>RAG &amp; agents</code></p>
+</td></tr>
 <tr><td valign="top" align="center" width="130">
 <h3>2025</h3>
 <sub>Regulator</sub>
 </td><td valign="top">
 <b>Senior Full Stack Developer &amp; AI Engineer</b><br>
 Avanade Asia Pte Ltd (Client: MAS) · deployed at Monetary Authority of Singapore<br>
-<sub>Nov 2025 – present</sub>
+<sub>Nov 2025 – Nov 2026</sub>
 <p>Architected <a href="https://pathfin.ai/">PathFin.ai</a>, a financial AI platform with a RAG chatbot in production, and a two-portal CBDC issuance platform on Hyperledger Besu that passed the client&#39;s security audits.</p>
 <p><code><b>~99% audit compliance</b></code> <code>RAG in production</code> <code>Serverless AWS</code></p>
 </td></tr>

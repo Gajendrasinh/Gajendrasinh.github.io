@@ -21,19 +21,34 @@ export function initHeroRoles({ data, reduceMotion }) {
     rest.textContent = text.slice(count);
   };
 
-  function fit() {
+  // Width of the longest role at the current font size.
+  function widestRole() {
     let widest = 0;
-    line.style.fontSize = '100px';
     for (const role of roles) {
       setRole(role, role.length);
       widest = Math.max(widest, line.getBoundingClientRect().width);
     }
     setRole(roles[roleIndex], visible);
-    if (widest > 0) line.style.fontSize = `${Math.min(300, (100 * ghost.clientWidth * 0.93) / widest).toFixed(1)}px`;
+    return widest;
+  }
+
+  function fit() {
+    const room = ghost.clientWidth * 0.93;
+    if (!room) return;
+    line.style.fontSize = '100px';
+    let widest = widestRole();
+    if (!widest) return;
+    let size = Math.min(300, (100 * room) / widest);
+    line.style.fontSize = `${size.toFixed(1)}px`;
+    // Text does not always scale in exact proportion (font swaps, rounding), so measure again and shrink if needed.
+    widest = widestRole();
+    if (widest > room) line.style.fontSize = `${((size * room) / widest).toFixed(1)}px`;
   }
 
   fit();
   window.addEventListener('resize', fit);
+  window.addEventListener('load', fit);
+  if ('ResizeObserver' in window) new ResizeObserver(fit).observe(ghost);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
 
   if (reduceMotion || roles.length < 2) return;

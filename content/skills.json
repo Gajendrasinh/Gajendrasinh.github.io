@@ -138,7 +138,7 @@
       "symbol": "Re",
       "name": "React",
       "family": "frontend",
-      "text": "Portals, dashboards and micro-frontends at Avanade (Client: MAS), Toshiba, OCBC and Visa.",
+      "text": "AI application front ends at Rhino Partners (Client: JTC Corporation), plus portals and micro-frontends at Avanade (Client: MAS), Toshiba, OCBC and Visa.",
       "logo": "react"
     },
     {
@@ -193,7 +193,7 @@
       "symbol": "Rg",
       "name": "RAG",
       "family": "ai",
-      "text": "A production chatbot answering authenticated financial knowledge queries.",
+      "text": "Production RAG on Azure AI Search and on PostgreSQL with pgvector, including the PathFin.ai chatbot.",
       "logo": "rag"
     },
     {
@@ -214,7 +214,7 @@
       "symbol": "Lg",
       "name": "LangChain / LangGraph",
       "family": "ai",
-      "text": "Hands-on LLM orchestration.",
+      "text": "Agent and orchestration workflows, alongside Semantic Kernel and LlamaIndex.",
       "logo": "langchain"
     },
     {
@@ -263,7 +263,7 @@
       "symbol": "Dk",
       "name": "Docker",
       "family": "cloud",
-      "text": "Containerised services at Avanade (Client: MAS), Toshiba and OCBC.",
+      "text": "Containerised AI applications at Rhino Partners (Client: JTC Corporation), and services at Avanade (Client: MAS), Toshiba and OCBC.",
       "logo": "docker"
     },
     {
@@ -284,7 +284,7 @@
       "symbol": "Az",
       "name": "Azure DevOps",
       "family": "cloud",
-      "text": "Release automation at Visa and Toshiba.",
+      "text": "CI/CD for AI applications at Rhino Partners (Client: JTC Corporation), and release automation at Visa and Toshiba.",
       "logo": "azuredevops"
     },
     {

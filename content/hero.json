@@ -1,6 +1,7 @@
 {
   "$schema": "../schema/hero.schema.json",
   "roles": [
+    "AI Application Engineer",
     "Full Stack Engineer",
     "AI Engineer",
     "Technical Lead",
@@ -8,7 +9,7 @@
   ],
   "who": "__{name}__ · {location}",
   "title": "Full Stack *&* AI Engineer.",
-  "tagline": "Senior engineer and technical lead. 12+ years shipping production platforms for Avanade (Client: MAS), OCBC, Visa, Toshiba and DHL, now with generative AI in production.",
+  "tagline": "Senior AI application engineer and technical lead. 12+ years shipping production platforms, now building enterprise AI applications for Rhino Partners (Client: JTC Corporation).",
   "actions": [
     {
       "label": "Download resume",
@@ -44,6 +45,7 @@
   "clients": {
     "label": "Platforms delivered for",
     "names": [
+      "Rhino Partners (Client: JTC Corporation)",
       "Avanade (Client: MAS)",
       "OCBC Bank",
       "Visa",
