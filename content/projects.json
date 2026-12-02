@@ -2,13 +2,91 @@
   "$schema": "../schema/projects.schema.json",
   "eyebrow": "Work",
   "heading": "Things I've *built.*",
-  "intro": "Five production platforms for a regulator, a bank, retail and payments, and one open-source MCP server. Each shows the need, what I built and the result.",
+  "intro": "Seven production platforms for a regulator, a bank, retail and payments, and one open-source MCP server. Each shows the need, what I built and the result.",
   "labels": {
     "need": "The need.",
     "built": "What I built."
   },
   "note": "Client code is confidential. The MCP server is public on [GitHub]({github}), and I'm glad to walk through the architecture of the rest in an interview.",
   "items": [
+    {
+      "tab": "FFI Knowledge Hub",
+      "label": "Avanade Asia (Client: Monetary Authority of Singapore) · Generative AI",
+      "title": "FFI Knowledge Hub",
+      "need": "Singapore's financial institutions needed one trusted place to move AI from pilot to production: peer-validated use cases, vetted solution providers, training and a community, with answers on demand.",
+      "built": "I built the hub as the next generation of PathFin.ai: a new design and new modules for solution providers, use cases, case studies, training providers, community activities and a newsletter, with a RAG chatbot that answers questions from the hub's own content.",
+      "highlights": [
+        "RAG chatbot grounded in hub content",
+        "Solution provider and training directories",
+        "Use cases and case studies",
+        "Community activities and newsletter"
+      ],
+      "tech": [
+        "React",
+        "TypeScript",
+        "RAG",
+        "OpenAI",
+        "pgvector",
+        "AWS"
+      ],
+      "metricsLabel": "At a glance",
+      "metrics": [
+        {
+          "value": "6",
+          "label": "new content modules"
+        },
+        {
+          "value": "RAG",
+          "label": "chatbot on hub content"
+        },
+        {
+          "value": "Live",
+          "label": "for Singapore's financial sector"
+        }
+      ],
+      "link": {
+        "label": "Visit knowledgehub.ffi.sg",
+        "url": "https://knowledgehub.ffi.sg/"
+      },
+      "open": true
+    },
+    {
+      "tab": "ffi.sg",
+      "label": "Avanade Asia (Client: Monetary Authority of Singapore) · Corporate website",
+      "title": "Future of Finance Institute website",
+      "need": "MAS's new Future of Finance Institute needed a public home that explains its mission, its four pillars and its initiatives to financial institutions, technology firms and partners.",
+      "built": "I built the corporate website: about, the four pillars (Knowledge Hub, Innovation Garage, Industry Sandboxes and Implementation Toolkits), initiatives such as PathFin.ai and Project Guardian, the ecosystem and partners, and contact.",
+      "highlights": [
+        "Four pillars and initiatives",
+        "Ecosystem and partner pages",
+        "Links into the Knowledge Hub",
+        "Responsive on every device"
+      ],
+      "tech": [
+        "React",
+        "TypeScript",
+        "Responsive design"
+      ],
+      "metricsLabel": "At a glance",
+      "metrics": [
+        {
+          "value": "4",
+          "label": "pillars presented"
+        },
+        {
+          "value": "6",
+          "label": "partners featured"
+        },
+        {
+          "value": "Live",
+          "label": "public website of the institute"
+        }
+      ],
+      "link": {
+        "label": "Visit ffi.sg",
+        "url": "https://ffi.sg/"
+      }
+    },
     {
       "tab": "PathFin.ai",
       "label": "Avanade Asia (Client: Monetary Authority of Singapore) · Generative AI",
@@ -50,8 +128,7 @@
       "link": {
         "label": "Visit pathfin.ai",
         "url": "https://pathfin.ai/"
-      },
-      "open": true
+      }
     },
     {
       "tab": "CBDC Platform",

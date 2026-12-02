@@ -66,9 +66,57 @@
 
 ## Things I've built.
 
-<p>Five production platforms for a regulator, a bank, retail and payments, and one open-source MCP server. Each shows the need, what I built and the result.</p>
+<p>Seven production platforms for a regulator, a bank, retail and payments, and one open-source MCP server. Each shows the need, what I built and the result.</p>
 
 <details open>
+<summary><b>FFI Knowledge Hub</b>&nbsp; <sub>Avanade Asia (Client: Monetary Authority of Singapore) · Generative AI</sub></summary>
+<br>
+<table>
+<tr><td valign="top" width="64%">
+<p><b>The need.</b> Singapore&#39;s financial institutions needed one trusted place to move AI from pilot to production: peer-validated use cases, vetted solution providers, training and a community, with answers on demand.</p>
+<p><b>What I built.</b> I built the hub as the next generation of PathFin.ai: a new design and new modules for solution providers, use cases, case studies, training providers, community activities and a newsletter, with a RAG chatbot that answers questions from the hub&#39;s own content.</p>
+<ul>
+<li>RAG chatbot grounded in hub content</li>
+<li>Solution provider and training directories</li>
+<li>Use cases and case studies</li>
+<li>Community activities and newsletter</li>
+</ul>
+<p><code>React</code> <code>TypeScript</code> <code>RAG</code> <code>OpenAI</code> <code>pgvector</code> <code>AWS</code></p>
+<p><a href="https://knowledgehub.ffi.sg/">Visit knowledgehub.ffi.sg ›</a></p>
+</td><td valign="top">
+<p><sub>At a glance</sub></p>
+<p><b>6</b><br><sub>new content modules</sub></p>
+<p><b>RAG</b><br><sub>chatbot on hub content</sub></p>
+<p><b>Live</b><br><sub>for Singapore&#39;s financial sector</sub></p>
+</td></tr>
+</table>
+</details>
+
+<details>
+<summary><b>Future of Finance Institute website</b>&nbsp; <sub>Avanade Asia (Client: Monetary Authority of Singapore) · Corporate website</sub></summary>
+<br>
+<table>
+<tr><td valign="top" width="64%">
+<p><b>The need.</b> MAS&#39;s new Future of Finance Institute needed a public home that explains its mission, its four pillars and its initiatives to financial institutions, technology firms and partners.</p>
+<p><b>What I built.</b> I built the corporate website: about, the four pillars (Knowledge Hub, Innovation Garage, Industry Sandboxes and Implementation Toolkits), initiatives such as PathFin.ai and Project Guardian, the ecosystem and partners, and contact.</p>
+<ul>
+<li>Four pillars and initiatives</li>
+<li>Ecosystem and partner pages</li>
+<li>Links into the Knowledge Hub</li>
+<li>Responsive on every device</li>
+</ul>
+<p><code>React</code> <code>TypeScript</code> <code>Responsive design</code></p>
+<p><a href="https://ffi.sg/">Visit ffi.sg ›</a></p>
+</td><td valign="top">
+<p><sub>At a glance</sub></p>
+<p><b>4</b><br><sub>pillars presented</sub></p>
+<p><b>6</b><br><sub>partners featured</sub></p>
+<p><b>Live</b><br><sub>public website of the institute</sub></p>
+</td></tr>
+</table>
+</details>
+
+<details>
 <summary><b>PathFin.ai</b>&nbsp; <sub>Avanade Asia (Client: Monetary Authority of Singapore) · Generative AI</sub></summary>
 <br>
 <table>
