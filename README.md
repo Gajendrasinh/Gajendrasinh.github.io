@@ -66,9 +66,55 @@
 
 ## Things I've built.
 
-<p>Seven production platforms for a regulator, a bank, retail and payments, and one open-source MCP server. Each shows the need, what I built and the result.</p>
+<p>Nine platforms for government, a regulator, a bank, retail and payments, and one open-source MCP server. Each shows the need, what I built and the result.</p>
 
 <details open>
+<summary><b>FHE DocChecker</b>&nbsp; <sub>Rhino Partners (Client: JTC Corporation) · Generative AI</sub></summary>
+<br>
+<table>
+<tr><td valign="top" width="64%">
+<p><b>The need.</b> Tender submissions in PDF and Word had to be checked for financial evaluation, with every result traceable to its source page.</p>
+<p><b>What I built.</b> I built a full-stack web app where four GPT-4o agents extract structured data in parallel and Python rule engines make the final decision. It produces a pass, fail or review-required report with a draft email to the tenderer.</p>
+<ul>
+<li>Rules decide, so results can be tested</li>
+<li>Signatories checked against ACRA directors</li>
+<li>Live scan progress and source page viewer</li>
+<li>One-time-code sign-in, roles and audit log</li>
+</ul>
+<p><code>Python</code> <code>FastAPI</code> <code>React</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Azure OpenAI</code> <code>Docker</code></p>
+</td><td valign="top">
+<p><sub>Scope</sub></p>
+<p><b>4</b><br><sub>AI extraction agents in parallel</sub></p>
+<p><b>~400</b><br><sub>automated tests</sub></p>
+<p><b>3</b><br><sub>outcomes: pass, fail or review</sub></p>
+</td></tr>
+</table>
+</details>
+
+<details>
+<summary><b>Matchy-Matchy: Bank Reconciliation</b>&nbsp; <sub>Rhino Partners (Client: JTC Corporation) · Finance automation</sub></summary>
+<br>
+<table>
+<tr><td valign="top" width="64%">
+<p><b>The need.</b> Ledger and bank statement lines had to be reconciled by account and month, from file upload through review to approval.</p>
+<p><b>What I built.</b> I built a full-stack web app around a rule-driven matching engine that nets many-to-many transactions to zero, with a PostgreSQL-backed job queue and background worker running the scans. Web, API, worker and AI services are deployed to Azure staging.</p>
+<ul>
+<li>GIRO results tested against manual grouping</li>
+<li>Bulk scans and match decisions</li>
+<li>Hash-chained, tamper-evident audit log</li>
+<li>Passwordless database access on Azure</li>
+</ul>
+<p><code>Next.js</code> <code>TypeScript</code> <code>Bun</code> <code>PostgreSQL</code> <code>Python / FastAPI</code> <code>Docker</code> <code>Azure Container Apps</code> <code>GitLab CI</code></p>
+</td><td valign="top">
+<p><sub>Scope</sub></p>
+<p><b>6</b><br><sub>payment types with matching presets</sub></p>
+<p><b>1,104</b><br><sub>automated tests passing</sub></p>
+<p><b>5</b><br><sub>user roles with controlled access</sub></p>
+</td></tr>
+</table>
+</details>
+
+<details>
 <summary><b>FFI Knowledge Hub</b>&nbsp; <sub>Avanade Asia (Client: Monetary Authority of Singapore) · Generative AI</sub></summary>
 <br>
 <table>

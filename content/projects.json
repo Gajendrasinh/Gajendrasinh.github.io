@@ -2,13 +2,89 @@
   "$schema": "../schema/projects.schema.json",
   "eyebrow": "Work",
   "heading": "Things I've *built.*",
-  "intro": "Seven production platforms for a regulator, a bank, retail and payments, and one open-source MCP server. Each shows the need, what I built and the result.",
+  "intro": "Nine platforms for government, a regulator, a bank, retail and payments, and one open-source MCP server. Each shows the need, what I built and the result.",
   "labels": {
     "need": "The need.",
     "built": "What I built."
   },
   "note": "Client code is confidential. The MCP server is public on [GitHub]({github}), and I'm glad to walk through the architecture of the rest in an interview.",
   "items": [
+    {
+      "tab": "FHE DocChecker",
+      "label": "Rhino Partners (Client: JTC Corporation) · Generative AI",
+      "title": "FHE DocChecker",
+      "need": "Tender submissions in PDF and Word had to be checked for financial evaluation, with every result traceable to its source page.",
+      "built": "I built a full-stack web app where four GPT-4o agents extract structured data in parallel and Python rule engines make the final decision. It produces a pass, fail or review-required report with a draft email to the tenderer.",
+      "highlights": [
+        "Rules decide, so results can be tested",
+        "Signatories checked against ACRA directors",
+        "Live scan progress and source page viewer",
+        "One-time-code sign-in, roles and audit log"
+      ],
+      "tech": [
+        "Python",
+        "FastAPI",
+        "React",
+        "TypeScript",
+        "PostgreSQL",
+        "Azure OpenAI",
+        "Docker"
+      ],
+      "metricsLabel": "Scope",
+      "metrics": [
+        {
+          "value": "4",
+          "label": "AI extraction agents in parallel"
+        },
+        {
+          "value": "~400",
+          "label": "automated tests"
+        },
+        {
+          "value": "3",
+          "label": "outcomes: pass, fail or review"
+        }
+      ],
+      "open": true
+    },
+    {
+      "tab": "Matchy-Matchy",
+      "label": "Rhino Partners (Client: JTC Corporation) · Finance automation",
+      "title": "Matchy-Matchy: Bank Reconciliation",
+      "need": "Ledger and bank statement lines had to be reconciled by account and month, from file upload through review to approval.",
+      "built": "I built a full-stack web app around a rule-driven matching engine that nets many-to-many transactions to zero, with a PostgreSQL-backed job queue and background worker running the scans. Web, API, worker and AI services are deployed to Azure staging.",
+      "highlights": [
+        "GIRO results tested against manual grouping",
+        "Bulk scans and match decisions",
+        "Hash-chained, tamper-evident audit log",
+        "Passwordless database access on Azure"
+      ],
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "Bun",
+        "PostgreSQL",
+        "Python / FastAPI",
+        "Docker",
+        "Azure Container Apps",
+        "GitLab CI"
+      ],
+      "metricsLabel": "Scope",
+      "metrics": [
+        {
+          "value": "6",
+          "label": "payment types with matching presets"
+        },
+        {
+          "value": "1,104",
+          "label": "automated tests passing"
+        },
+        {
+          "value": "5",
+          "label": "user roles with controlled access"
+        }
+      ]
+    },
     {
       "tab": "FFI Knowledge Hub",
       "label": "Avanade Asia (Client: Monetary Authority of Singapore) · Generative AI",
@@ -47,8 +123,7 @@
       "link": {
         "label": "Visit knowledgehub.ffi.sg",
         "url": "https://knowledgehub.ffi.sg/"
-      },
-      "open": true
+      }
     },
     {
       "tab": "ffi.sg",
