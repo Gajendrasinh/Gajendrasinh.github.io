@@ -69,24 +69,24 @@
 <p>Nine platforms for government, a regulator, a bank, retail and payments, and one open-source MCP server. Each shows the need, what I built and the result.</p>
 
 <details open>
-<summary><b>FHE DocChecker</b>&nbsp; <sub>Rhino Partners (Client: JTC Corporation) · Generative AI</sub></summary>
+<summary><b>FHE DocChecker: Tender Compliance</b>&nbsp; <sub>Rhino Partners (Client: JTC Corporation) · Generative AI</sub></summary>
 <br>
 <table>
 <tr><td valign="top" width="64%">
-<p><b>The need.</b> Tender submissions in PDF and Word had to be checked for financial evaluation, with every result traceable to its source page.</p>
-<p><b>What I built.</b> I built a full-stack web app where four GPT-4o agents extract structured data in parallel and Python rule engines make the final decision. It produces a pass, fail or review-required report with a draft email to the tenderer.</p>
+<p><b>The need.</b> Officers checked Financial Health Evaluation tender submissions by hand, often hundreds of pages each. It was slow, and pages were easy to miss.</p>
+<p><b>What I built.</b> I built an AI tool that runs four vision validators in parallel, then checks company names and signatories across documents. Coded rules back every pass/fail result. Reviewers get a report with page citations and a draft email.</p>
 <ul>
-<li>Rules decide, so results can be tested</li>
-<li>Signatories checked against ACRA directors</li>
-<li>Live scan progress and source page viewer</li>
-<li>One-time-code sign-in, roles and audit log</li>
+<li>Split-and-merge batching drops no pages</li>
+<li>Pass/fail not left to the model alone</li>
+<li>Live agent progress while a scan runs</li>
+<li>Released to a government cloud sandbox</li>
 </ul>
-<p><code>Python</code> <code>FastAPI</code> <code>React</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Azure OpenAI</code> <code>Docker</code></p>
+<p><code>Python / FastAPI</code> <code>PostgreSQL</code> <code>Azure OpenAI</code> <code>React</code> <code>TypeScript</code> <code>Azure Container Apps</code> <code>GitLab CI</code></p>
 </td><td valign="top">
 <p><sub>Scope</sub></p>
-<p><b>4</b><br><sub>AI extraction agents in parallel</sub></p>
-<p><b>~400</b><br><sub>automated tests</sub></p>
-<p><b>3</b><br><sub>outcomes: pass, fail or review</sub></p>
+<p><b>4</b><br><sub>AI validators in parallel</sub></p>
+<p><b>1,000</b><br><sub>pages supported per submission</sub></p>
+<p><b>344</b><br><sub>backend tests</sub></p>
 </td></tr>
 </table>
 </details>

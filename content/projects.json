@@ -12,37 +12,37 @@
     {
       "tab": "FHE DocChecker",
       "label": "Rhino Partners (Client: JTC Corporation) · Generative AI",
-      "title": "FHE DocChecker",
-      "need": "Tender submissions in PDF and Word had to be checked for financial evaluation, with every result traceable to its source page.",
-      "built": "I built a full-stack web app where four GPT-4o agents extract structured data in parallel and Python rule engines make the final decision. It produces a pass, fail or review-required report with a draft email to the tenderer.",
+      "title": "FHE DocChecker: Tender Compliance",
+      "need": "Officers checked Financial Health Evaluation tender submissions by hand, often hundreds of pages each. It was slow, and pages were easy to miss.",
+      "built": "I built an AI tool that runs four vision validators in parallel, then checks company names and signatories across documents. Coded rules back every pass/fail result. Reviewers get a report with page citations and a draft email.",
       "highlights": [
-        "Rules decide, so results can be tested",
-        "Signatories checked against ACRA directors",
-        "Live scan progress and source page viewer",
-        "One-time-code sign-in, roles and audit log"
+        "Split-and-merge batching drops no pages",
+        "Pass/fail not left to the model alone",
+        "Live agent progress while a scan runs",
+        "Released to a government cloud sandbox"
       ],
       "tech": [
-        "Python",
-        "FastAPI",
-        "React",
-        "TypeScript",
+        "Python / FastAPI",
         "PostgreSQL",
         "Azure OpenAI",
-        "Docker"
+        "React",
+        "TypeScript",
+        "Azure Container Apps",
+        "GitLab CI"
       ],
       "metricsLabel": "Scope",
       "metrics": [
         {
           "value": "4",
-          "label": "AI extraction agents in parallel"
+          "label": "AI validators in parallel"
         },
         {
-          "value": "~400",
-          "label": "automated tests"
+          "value": "1,000",
+          "label": "pages supported per submission"
         },
         {
-          "value": "3",
-          "label": "outcomes: pass, fail or review"
+          "value": "344",
+          "label": "backend tests"
         }
       ],
       "open": true
