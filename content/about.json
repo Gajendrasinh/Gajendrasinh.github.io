@@ -8,6 +8,10 @@
     "label": "What you can hire me for",
     "items": [
       {
+        "title": "Forward Deployed Engineer (target role)",
+        "text": "I work from a customer's problem to a system in production: scoping, building LLM agents and RAG, deploying, then fixing what users find."
+      },
+      {
         "title": "Full stack engineer",
         "text": "Java, Spring Boot, microservices and Kafka on the back end, React.js and Angular on the front end, running on AWS."
       },
@@ -48,7 +52,7 @@
       },
       {
         "label": "Looking for",
-        "value": "Full stack, AI engineer or technical lead"
+        "value": "Forward Deployed Engineer (FDE), AI engineer, full stack or technical lead"
       },
       {
         "label": "Role type",

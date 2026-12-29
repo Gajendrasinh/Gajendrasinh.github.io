@@ -38,13 +38,14 @@
 <table>
 <tr><th align="left">What you can hire me for</th><th align="left">Quick facts</th></tr>
 <tr><td valign="top" width="55%">
+<p><b>Forward Deployed Engineer (target role)</b><br>I work from a customer&#39;s problem to a system in production: scoping, building LLM agents and RAG, deploying, then fixing what users find.</p>
 <p><b>Full stack engineer</b><br>Java, Spring Boot, microservices and Kafka on the back end, React.js and Angular on the front end, running on AWS.</p>
 <p><b>AI engineer</b><br>Production AI applications: RAG, embeddings, vector search, agents and LLM APIs on Azure OpenAI and OpenAI, plus MCP servers for AI agents.</p>
 <p><b>Technical lead</b><br>I led a six-service SAP integration from proof of concept to production.</p>
 </td><td valign="top">
 <table>
 <tr><td>Status</td><td><b>Open to new roles</b></td></tr>
-<tr><td>Looking for</td><td><b>Full stack, AI engineer or technical lead</b></td></tr>
+<tr><td>Looking for</td><td><b>Forward Deployed Engineer (FDE), AI engineer, full stack or technical lead</b></td></tr>
 <tr><td>Role type</td><td><b>Permanent</b></td></tr>
 <tr><td>Part-time</td><td><b>Mentoring, training, freelance</b></td></tr>
 <tr><td>Based in</td><td><b>Singapore</b></td></tr>
@@ -324,7 +325,7 @@
 
 ## Twelve years in production.
 
-<p>Seven roles, newest first. Each year marks when the role began.</p>
+<p>Seven roles, newest first. Roles tagged FDE-style were forward-deployed in practice: a client&#39;s problem, scoped, built and taken to users.</p>
 
 <table>
 <tr><td valign="top" align="center" width="130">
@@ -334,8 +335,8 @@
 <b>Senior AI Application Engineer</b><br>
 Rhino Partners Pte Ltd (Client: JTC Corporation) · Singapore<br>
 <sub>Dec 2026 – present</sub>
-<p>Turning AI prototypes into secure, enterprise-ready applications: chatbots, knowledge assistants, RAG and agentic workflows on Azure OpenAI, Azure AI Foundry and Azure AI Search, with React, TypeScript, Python and Java around them.</p>
-<p><code><b>Production AI apps</b></code> <code>Azure OpenAI · AI Search</code> <code>RAG &amp; agents</code></p>
+<p>Building AI applications around how officers work. FHE DocChecker checks tender submissions with four parallel LLM validators and coded rules, was reworked from a tester&#39;s findings, and runs in a government cloud sandbox. Also built a bank reconciliation app, now on Azure staging.</p>
+<p><code><b>Production AI apps</b></code> <code>Azure OpenAI · AI Search</code> <code>RAG &amp; agents</code> <code>FDE-style delivery</code></p>
 </td></tr>
 <tr><td valign="top" align="center" width="130">
 <h3>2025</h3>
@@ -345,7 +346,7 @@ Rhino Partners Pte Ltd (Client: JTC Corporation) · Singapore<br>
 Avanade Asia Pte Ltd (Client: Monetary Authority of Singapore) · Singapore<br>
 <sub>Nov 2025 – Nov 2026</sub>
 <p>Architected <a href="https://pathfin.ai/">PathFin.ai</a>, a financial AI platform with a RAG chatbot in production, and a two-portal CBDC issuance platform on Hyperledger Besu that passed the client&#39;s security audits.</p>
-<p><code><b>~99% audit compliance</b></code> <code>RAG in production</code> <code>Serverless AWS</code></p>
+<p><code><b>~99% audit compliance</b></code> <code>RAG in production</code> <code>Serverless AWS</code> <code>FDE-style delivery</code></p>
 </td></tr>
 <tr><td valign="top" align="center" width="130">
 <h3>2024</h3>
@@ -355,7 +356,7 @@ Avanade Asia Pte Ltd (Client: Monetary Authority of Singapore) · Singapore<br>
 Toshiba Global Commerce · via DNA Infotech<br>
 <sub>Mar 2024 – Nov 2025</sub>
 <p>Built real-time POS transaction microservices on Java, Quarkus, Spring Boot and Kafka, and led the SAP-to-Fuel/POS integration platform as Technical Lead.</p>
-<p><code><b>Technical Lead</b></code> <code>~1M records</code> <code>25% lower frontend latency</code></p>
+<p><code><b>Technical Lead</b></code> <code>~1M records</code> <code>25% lower frontend latency</code> <code>FDE-style delivery</code></p>
 </td></tr>
 <tr><td valign="top" align="center" width="130">
 <h3>2023</h3>
@@ -365,7 +366,7 @@ Toshiba Global Commerce · via DNA Infotech<br>
 OCBC Bank · Singapore<br>
 <sub>Sep 2023 – Mar 2024</sub>
 <p>Delivered the Large Corporate Loan Approval platform end to end: two Spring Boot microservices, two React micro-frontends and Kafka integration with downstream banking systems.</p>
-<p><code>Micro-frontends</code> <code>Kafka</code> <code>6-month delivery</code></p>
+<p><code>Micro-frontends</code> <code>Kafka</code> <code>6-month delivery</code> <code>FDE-style delivery</code></p>
 </td></tr>
 <tr><td valign="top" align="center" width="130">
 <h3>2022</h3>
@@ -516,7 +517,7 @@ Plumslice Lab &amp; Lumium Innovation · India<br>
 ## Let's talk.
 
 <p><b>🟢 Open to new roles</b></p>
-<p>I&#39;m open to permanent roles as a full stack engineer, AI engineer or technical lead, and to part-time mentoring, training and freelance work. I&#39;m based in Singapore on an Employment Pass, and email or WhatsApp reaches me fastest.</p>
+<p>I&#39;m looking for a permanent role as a Forward Deployed Engineer. I&#39;m also open to AI engineer, full stack and technical lead roles, and to part-time mentoring, training and freelance work. I&#39;m based in Singapore on an Employment Pass, and email or WhatsApp reaches me fastest.</p>
 
 <table>
 <tr><td><sub>Email</sub></td><td><a href="mailto:gajendrasinh.zala93@gmail.com">gajendrasinh.zala93@gmail.com</a></td><td align="right"><a href="mailto:gajendrasinh.zala93@gmail.com?subject=Hello%20Gajendrasinh%20Zala"><img src="docs/readme/btn-send-email.svg" alt="Send email" height="40"></a></td></tr>
