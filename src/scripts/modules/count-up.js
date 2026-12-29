@@ -14,9 +14,9 @@ export function initCountUp({ reduceMotion, canObserve }) {
         const step = (now) => {
           if (startedAt === null) startedAt = now;
           const progress = Math.min(1, (now - startedAt) / DURATION_MS);
-          node.textContent = Math.round(end * (1 - (1 - progress) ** 3));
+          node.textContent = Math.round(end * (1 - (1 - progress) ** 3)).toLocaleString('en');
           if (progress < 1) requestAnimationFrame(step);
-          else node.textContent = end;
+          else node.textContent = end.toLocaleString('en');
         };
         requestAnimationFrame(step);
       }

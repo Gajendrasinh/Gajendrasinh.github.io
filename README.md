@@ -311,11 +311,11 @@
 
 ## Measured results.
 
-<p>Six outcomes from production work, each measured against the baseline before I started.</p>
+<p>Results from client work. The JTC figures show scale and testing, from apps now in sandbox and staging.</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/readme/results-dark.svg">
-  <img src="docs/readme/results-light.svg" alt="Measured results: ~99% security audit compliance (Avanade (Client: Monetary Authority of Singapore) · CBDC); ~60% faster deployments (Avanade (Client: Monetary Authority of Singapore) · PathFin.ai); ~40% lower infrastructure cost (Avanade (Client: Monetary Authority of Singapore) · PathFin.ai); ~70% less debugging time (Avanade (Client: Monetary Authority of Singapore) · CBDC); ~1M records processed (Toshiba · SAP); 20% higher api throughput (Visa · Payments)." width="100%">
+  <img src="docs/readme/results-light.svg" alt="Measured results: 1,000 pages per submission (Rhino Partners (Client: JTC Corporation) · FHE DocChecker); 4 ai validators in parallel (Rhino Partners (Client: JTC Corporation) · FHE DocChecker); 1,104 automated tests passing (Rhino Partners (Client: JTC Corporation) · Matchy-Matchy); ~99% security audit compliance (Avanade (Client: Monetary Authority of Singapore) · CBDC); ~60% faster deployments (Avanade (Client: Monetary Authority of Singapore) · PathFin.ai); ~40% lower infrastructure cost (Avanade (Client: Monetary Authority of Singapore) · PathFin.ai); ~70% less debugging time (Avanade (Client: Monetary Authority of Singapore) · CBDC); ~1M records processed (Toshiba · SAP); 20% higher api throughput (Visa · Payments)." width="100%">
 </picture>
 
 ---

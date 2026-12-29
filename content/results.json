@@ -2,8 +2,32 @@
   "$schema": "../schema/results.schema.json",
   "eyebrow": "Results",
   "heading": "Measured *results.*",
-  "intro": "Six outcomes from production work, each measured against the baseline before I started.",
+  "intro": "Results from client work. The JTC figures show scale and testing, from apps now in sandbox and staging.",
   "items": [
+    {
+      "context": "Rhino Partners (Client: JTC Corporation) · FHE DocChecker",
+      "prefix": "",
+      "value": 1000,
+      "suffix": "",
+      "title": "Pages per submission",
+      "text": "Supported in one tender check, with batching that drops no pages."
+    },
+    {
+      "context": "Rhino Partners (Client: JTC Corporation) · FHE DocChecker",
+      "prefix": "",
+      "value": 4,
+      "suffix": "",
+      "title": "AI validators in parallel",
+      "text": "With coded rules, so pass/fail never rests on the model alone."
+    },
+    {
+      "context": "Rhino Partners (Client: JTC Corporation) · Matchy-Matchy",
+      "prefix": "",
+      "value": 1104,
+      "suffix": "",
+      "title": "Automated tests passing",
+      "text": "Behind a bank reconciliation app covering 6 payment types."
+    },
     {
       "context": "Avanade (Client: Monetary Authority of Singapore) · CBDC",
       "prefix": "~",

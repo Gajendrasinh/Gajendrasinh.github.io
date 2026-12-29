@@ -152,7 +152,7 @@ function resultsSvg({ results }, c, label) {
     const tx = (i % COLS) * (TILE_W + GAP);
     const ty = Math.floor(i / COLS) * (TILE_H + GAP);
     const text = wrap(item.text, 46);
-    return `<g transform="translate(${tx},${ty})"><rect width="${TILE_W}" height="${TILE_H}" rx="28" fill="${c.surface}"/><text x="30" y="46" font-size="14" fill="${c['ink-soft']}">${esc(item.context)}</text><text x="30" y="126" font-size="72" font-weight="600" letter-spacing="-3" fill="${c.ink}">${esc(item.prefix)}${item.value}<tspan font-size="30" dy="-30" dx="3" letter-spacing="0" fill="${c.tone}">${esc(item.suffix)}</tspan></text><text x="30" y="168" font-size="20" font-weight="600" fill="${c.ink}">${esc(item.title)}</text><text font-size="15" fill="${c['ink-soft']}">${text.map((line, n) => `<tspan x="30" y="${196 + n * 22}">${esc(line)}</tspan>`).join('')}</text></g>`;
+    return `<g transform="translate(${tx},${ty})"><rect width="${TILE_W}" height="${TILE_H}" rx="28" fill="${c.surface}"/><text x="30" y="46" font-size="${item.context.length > 46 ? 11.5 : 14}" fill="${c['ink-soft']}">${esc(item.context)}</text><text x="30" y="126" font-size="72" font-weight="600" letter-spacing="-3" fill="${c.ink}">${esc(item.prefix)}${item.value.toLocaleString('en')}<tspan font-size="30" dy="-30" dx="3" letter-spacing="0" fill="${c.tone}">${esc(item.suffix)}</tspan></text><text x="30" y="168" font-size="20" font-weight="600" fill="${c.ink}">${esc(item.title)}</text><text font-size="15" fill="${c['ink-soft']}">${text.map((line, n) => `<tspan x="30" y="${196 + n * 22}">${esc(line)}</tspan>`).join('')}</text></g>`;
   });
   return `${svgOpen(W, H, label)}
   ${tiles.join('\n  ')}
@@ -206,7 +206,7 @@ export function renderReadme(content, { tokensCss, avatar }) {
   const alt = {
     banner: fill(readme.bannerAlt, { ...tokens, title: plain(hero.title, tokens) }),
     skills: fill(readme.skillsAlt, { count: skills.items.length, families: skills.families.length, list: skills.items.map((item) => item.name).join(', ') }),
-    results: fill(readme.resultsAlt, { list: results.items.map((item) => `${item.prefix}${item.value}${item.suffix} ${item.title.toLowerCase()} (${item.context})`).join('; ') }),
+    results: fill(readme.resultsAlt, { list: results.items.map((item) => `${item.prefix}${item.value.toLocaleString('en')}${item.suffix} ${item.title.toLowerCase()} (${item.context})`).join('; ') }),
   };
   for (const theme of ['light', 'dark']) {
     files[`${ASSETS}/hero-${theme}.svg`] = heroSvg(content, tokens, palette[theme], theme, avatar);
