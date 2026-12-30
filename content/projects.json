@@ -2,12 +2,12 @@
   "$schema": "../schema/projects.schema.json",
   "eyebrow": "Work",
   "heading": "Things I've *built.*",
-  "intro": "Nine platforms for government, a regulator, a bank, retail and payments, and one open-source MCP server. Each shows the need, what I built and the result.",
+  "intro": "Nine platforms for government, a regulator, a bank, retail and payments, plus one open-source MCP server and a public set of AI agent skills. Each shows the need, what I built and the result.",
   "labels": {
     "need": "The need.",
     "built": "What I built."
   },
-  "note": "Client code is confidential. The MCP server is public on [GitHub]({github}), and I'm glad to walk through the architecture of the rest in an interview.",
+  "note": "Client code is confidential. The MCP server and SDP Skills are public on [GitHub]({github}), and I'm glad to walk through the architecture of the rest in an interview.",
   "items": [
     {
       "tab": "FHE DocChecker",
@@ -389,6 +389,46 @@
       "link": {
         "label": "View the code on GitHub",
         "url": "https://github.com/Gajendrasinh/enterprise-payment-intelligence-mcp"
+      }
+    },
+    {
+      "tab": "SDP Skills",
+      "label": "Public project · AI agents",
+      "title": "SDP Skills for AI Agents",
+      "need": "AI assistants write code quickly but often skip the discipline around it: clear stories, recorded decisions, tests, security and release checks.",
+      "built": "Seven skills that guide an AI assistant through planning, design, development, delivery, operation and reflection. One command installs them for one person or a whole project.",
+      "highlights": [
+        "One skill for each delivery stage",
+        "Release checks based on evidence",
+        "Approvals and releases stay with people",
+        "Installs on Windows, Mac and Linux"
+      ],
+      "tech": [
+        "AI agent skills",
+        "Node.js",
+        "npx",
+        "PowerShell",
+        "Bash",
+        "Markdown"
+      ],
+      "metricsLabel": "Scope",
+      "metrics": [
+        {
+          "value": "7",
+          "label": "skills across the delivery lifecycle"
+        },
+        {
+          "value": "12",
+          "label": "fill-in templates"
+        },
+        {
+          "value": "Public",
+          "label": "code on GitHub"
+        }
+      ],
+      "link": {
+        "label": "View the code on GitHub",
+        "url": "https://github.com/Gajendrasinh/sdp-skills"
       }
     }
   ]

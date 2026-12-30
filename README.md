@@ -67,7 +67,7 @@
 
 ## Things I've built.
 
-<p>Nine platforms for government, a regulator, a bank, retail and payments, and one open-source MCP server. Each shows the need, what I built and the result.</p>
+<p>Nine platforms for government, a regulator, a bank, retail and payments, plus one open-source MCP server and a public set of AI agent skills. Each shows the need, what I built and the result.</p>
 
 <details open>
 <summary><b>FHE DocChecker: Tender Compliance</b>&nbsp; <sub>Rhino Partners (Client: JTC Corporation) · Generative AI</sub></summary>
@@ -302,7 +302,31 @@
 </table>
 </details>
 
-<p><sub>Client code is confidential. The MCP server is public on <a href="https://github.com/Gajendrasinh">GitHub</a>, and I&#39;m glad to walk through the architecture of the rest in an interview.</sub></p>
+<details>
+<summary><b>SDP Skills for AI Agents</b>&nbsp; <sub>Public project · AI agents</sub></summary>
+<br>
+<table>
+<tr><td valign="top" width="64%">
+<p><b>The need.</b> AI assistants write code quickly but often skip the discipline around it: clear stories, recorded decisions, tests, security and release checks.</p>
+<p><b>What I built.</b> Seven skills that guide an AI assistant through planning, design, development, delivery, operation and reflection. One command installs them for one person or a whole project.</p>
+<ul>
+<li>One skill for each delivery stage</li>
+<li>Release checks based on evidence</li>
+<li>Approvals and releases stay with people</li>
+<li>Installs on Windows, Mac and Linux</li>
+</ul>
+<p><code>AI agent skills</code> <code>Node.js</code> <code>npx</code> <code>PowerShell</code> <code>Bash</code> <code>Markdown</code></p>
+<p><a href="https://github.com/Gajendrasinh/sdp-skills">View the code on GitHub ›</a></p>
+</td><td valign="top">
+<p><sub>Scope</sub></p>
+<p><b>7</b><br><sub>skills across the delivery lifecycle</sub></p>
+<p><b>12</b><br><sub>fill-in templates</sub></p>
+<p><b>Public</b><br><sub>code on GitHub</sub></p>
+</td></tr>
+</table>
+</details>
+
+<p><sub>Client code is confidential. The MCP server and SDP Skills are public on <a href="https://github.com/Gajendrasinh">GitHub</a>, and I&#39;m glad to walk through the architecture of the rest in an interview.</sub></p>
 
 ---
 
